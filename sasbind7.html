@@ -514,8 +514,8 @@
   </div>
 
   <script>
-    const API_URL = "https://script.google.com/macros/s/AKfycbxoJdW4J9-sSoj7dZIksuVGgNtptUykQSP8BN5rHRdrMtcOIsi_ZHx8oQMN_ITmXBQ/exec";
-    const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsApgqE7QyRbrFXaep-KiWaFwfnI39qSEdbY3NXk1__dP5rI5YHEfWLSKzhNpURn3XPjwXCpozDmyK/pub?gid=107493068&single=true&output=csv";
+    const API_URL = "https://script.google.com/macros/s/AKfycbzFgkFASDNqdCdDDp1jGXneWaeY9rEi3MXL7A1jUkzO4sikaGbKerkh6znfGDiTKQc/exec";
+    const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTUMxTsvvzAaQUcOD_cT_S0QsQl79lcmIRKA2AvJrloottO5vvZn1Q5pYJ53l5zpsQeascI3mcsHcMK/pub?gid=107493068&single=true&output=csv";
 
     // Konfigurasi Jadwal Ujian (Set ke tahun 2099 agar terbuka sekarang)
     const SCHEDULE_CONFIG = {
@@ -525,10 +525,10 @@
       closedMsgText: "Ujian telah ditutup."
     };
 
-    // ========================================================
-// 1. DATA SOAL PILIHAN GANDA - SILANG (X)
-// ========================================================
-const rawQuestions = [
+    // ==========================================
+    // 1. DATA SOAL PILIHAN GANDA (PG) - Diacak
+    // ==========================================
+    const rawQuestionsPG = [
   {
     id: 1,
     q: "Cermati kedua teks berikut!\n\nTeks 1\nDanau Toba terbentang luas dengan air biru kehijauan yang tenang. Di tengahnya, Pulau Samosir tampak hijau dan berbukit. Udara di sekitar danau terasa sejuk dan segar, terutama pada pagi hari. Perahu-perahu kayu kecil melaju pelan di permukaan air, meninggalkan garis putih di belakangnya. Rumah-rumah adat beratap melengkung berdiri rapi di tepi danau.\n\nTeks 2\nPada suatu malam, Raka terbangun karena mendengar suara gemericik air dari arah lemari kamarnya. Betapa kagetnya ia ketika melihat sebuah sungai kecil mengalir di dalam kamar, lengkap dengan perahu kertas yang melaju sendiri. Raka segera melompat ke perahu itu, dan tiba-tiba ia dibawa menuju negeri yang seluruhnya terbuat dari kertas. Di sana, pohon-pohon kertas melambai dan burung-burung lipat terbang mengelilinginya.\n\nTeks satu dan dua merupakan jenis teks ....",
